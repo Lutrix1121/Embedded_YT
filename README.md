@@ -1,6 +1,6 @@
 # YouTube Watch to Embed Redirector
 
-A Chrome extension that automatically redirects YouTube watch URLs to embed URLs, providing a cleaner viewing experience without YouTube's interface distractions.
+A Chrome extension that automatically redirects YouTube watch URLs to embed URLs, providing a cleaner viewing experience (and skipping ads) without YouTube's interface distractions. Works on most videos except ones for which creator turned the embed option off.
 
 ## 🚀 Features
 
@@ -13,9 +13,6 @@ A Chrome extension that automatically redirects YouTube watch URLs to embed URLs
 - **Manual Conversion**: Convert current tab with a single click
 
 ## 📥 Installation
-
-### From Chrome Web Store
-*Coming soon - extension pending review*
 
 ### Manual Installation (Developer Mode)
 1. Download or clone this repository
@@ -125,13 +122,7 @@ Contributions are welcome! Please feel free to:
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Built for users seeking a cleaner YouTube viewing experience
-- Inspired by the need to reduce YouTube's interface distractions
-- Thanks to the Chrome extension development community
+This project is licensed under the GNU GPL v3.0 License - see the [LICENSE](LICENSE) file for details.
 
 ## 📞 Support
 
@@ -142,7 +133,5 @@ If you encounter issues or have questions:
 - **Chrome Web Store**: Rate and review (when published)
 
 ---
-
-**Made with ❤️ for a better YouTube experience**
 
 *This extension is not affiliated with YouTube or Google*
