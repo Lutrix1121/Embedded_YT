@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 320px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .status {
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      text-align: center;
+      font-weight: bold;
+    }
+    .active {
+      background-color: #e8f5e8;
+      color: #2d5a2d;
+      border: 2px solid #4caf50;
+    }
+    .inactive {
+      background-color: #ffe8e8;
+      color: #8b0000;
+      border: 2px solid #f44336;
+    }
+    .toggle-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      gap: 10px;
+    }
+    .toggle-switch {
+      position: relative;
+      width: 60px;
+      height: 30px;
+      background-color: #ccc;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .toggle-switch.active {
+      background-color: #4caf50;
+    }
+    .toggle-slider {
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 24px;
+      height: 24px;
+      background-color: white;
+      border-radius: 50%;
+      transition: transform 0.3s;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+    .toggle-switch.active .toggle-slider {
+      transform: translateX(30px);
+    }
+    .toggle-label {
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background-color: #ff0000;
+      color: white;
+      cursor: pointer;
+      font-size: 14px;
+      margin-bottom: 10px;
+      transition: background-color 0.3s;
+    }
+    .button:hover {
+      background-color: #cc0000;
+    }
+    .button:disabled {
+      background-color: #999;
+      cursor: not-allowed;
+    }
+    .button.secondary {
+      background-color: #666;
+    }
+    .button.secondary:hover {
+      background-color: #555;
+    }
+    .info {
+      margin-top: 15px;
+      font-size: 12px;
+      color: #666;
+      line-height: 1.4;
+    }
+    .stats {
+      margin-top: 15px;
+      padding: 10px;
+      background-color: #f5f5f5;
+      border-radius: 5px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h3>YouTube Embed Redirector</h3>
+  </div>
+  
+  <div class="status" id="status">
+    ✓ Extension is active
+  </div>
+  
+  <div class="toggle-container">
+    <span class="toggle-label">OFF</span>
+    <div class="toggle-switch" id="toggleSwitch">
+      <div class="toggle-slider"></div>
+    </div>
+    <span class="toggle-label">ON</span>
+  </div>
+  
+  <button class="button" id="convertCurrent">
+    Convert Current Tab
+  </button>
+  
+  <button class="button secondary" id="clearBlacklist">
+    Clear Failed Videos List
+  </button>
+  
+  <div class="stats" id="stats">
+    <div><strong>Failed videos:</strong> <span id="failedCount">0</span></div>
+    <div><strong>Status:</strong> <span id="extensionStatus">Active</span></div>
+  </div>
+  
+  <div class="info">
+    This extension automatically redirects YouTube watch URLs to embed URLs:
+    <br><br>
+    <strong>From:</strong> youtube.com/watch?v=VIDEO_ID
+    <br>
+    <strong>To:</strong> youtube.com/embed/VIDEO_ID
+    <br><br>
+    Videos that can't be embedded are automatically remembered and skipped.
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
